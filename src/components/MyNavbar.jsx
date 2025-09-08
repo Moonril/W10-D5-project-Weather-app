@@ -18,7 +18,7 @@ const MyNavbar = function() {
 
                 <Dropdown>
                     <Dropdown.Toggle variant="transparent" className="text-light">
-                        Preferiti
+                        Favourites
                     </Dropdown.Toggle>
 
                     <Dropdown.Menu className="dropdown-menu dropdown-menu-end bg-black bg-dropdown">

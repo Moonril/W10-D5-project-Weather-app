@@ -135,32 +135,8 @@ const CityWeather = function () {
         getImages()
     }, [params.cityName]) 
 
-    // condizionale per evitare errori
+    // conditionals to avoid 'reading null'
 
-/*     
-    if (isError) {
-        return (
-            <div className="text-center p-5">
-                <NotFound />
-            </div>
-        )
-    }
-    
-    if (isLoading) {
-        return (
-            <div className="text-center">
-                <Spinner variant="primary" animation="border" />
-            </div>
-        )
-    } */
-/* 
-    if (!city) {
-        return <div className="text-center p-5">Loading..</div>
-    }
-    if (!cityForecast) {
-        return <div className="text-center p-5">Loading..</div> 
-    }
- */
 
     if (isError) {
     return (
@@ -185,13 +161,13 @@ if (isLoading || !city || !cityForecast) {
 
 
     const currDate = new Date()
-    const formattedDate = currDate.toLocaleDateString('it-IT', {
+    const formattedDate = currDate.toLocaleDateString('en-EN', {
         timeZone: tzCity,
         day: 'numeric',
         month: 'long',
         year: 'numeric'
     })
-    const currTime = new Date().toLocaleTimeString('it-IT', {
+    const currTime = new Date().toLocaleTimeString('en-EN', {
         timeZone: tzCity,
         hour: '2-digit',
         minute: '2-digit'
@@ -200,7 +176,7 @@ if (isLoading || !city || !cityForecast) {
       /* sunrise/set hours */
 
     function formatSunTime(unixTime) {
-        return new Date(unixTime * 1000).toLocaleTimeString('it-IT', {
+        return new Date(unixTime * 1000).toLocaleTimeString('en-EN', {
             timeZone: tzCity,
             timeZone: tzCity,
             hour: '2-digit',
@@ -304,7 +280,7 @@ if (isLoading || !city || !cityForecast) {
                 <ForecastCard cityForecast={cityForecast} targetDate={getDateOffset(1)} />
             </Row>
             {/* 2 days */}
-                <h5 className="pt-4 text-center m-0">{getDateOffset(2).toLocaleDateString('it-IT', {
+                <h5 className="pt-4 text-center m-0">{getDateOffset(2).toLocaleDateString('en-EN', {
                     timeZone: tzCity,
                     day: 'numeric',
                     month: 'long',
@@ -316,7 +292,7 @@ if (isLoading || !city || !cityForecast) {
                 <ForecastCard cityForecast={cityForecast} targetDate={getDateOffset(2)} />
             </Row>
             {/* 3 days */}
-                <h5 className="pt-4 text-center m-0">{getDateOffset(3).toLocaleDateString('it-IT', {
+                <h5 className="pt-4 text-center m-0">{getDateOffset(3).toLocaleDateString('en-EN', {
                     timeZone: tzCity,
                     day: 'numeric',
                     month: 'long',
@@ -327,7 +303,7 @@ if (isLoading || !city || !cityForecast) {
                 <ForecastCard cityForecast={cityForecast} targetDate={getDateOffset(3)} />
             </Row>
             {/* 4 days */}
-                <h5 className="pt-4 text-center m-0">{getDateOffset(4).toLocaleDateString('it-IT', {
+                <h5 className="pt-4 text-center m-0">{getDateOffset(4).toLocaleDateString('en-EN', {
                     timeZone: tzCity,
                     day: 'numeric',
                     month: 'long',

@@ -25,7 +25,7 @@ function ForecastCard({ cityForecast, targetDate, timeZone }) {
     <>
       {todayForecasts.map((day, i) => {
 
-        const localTime = new Date(day.dt * 1000).toLocaleTimeString('es-ES', {
+        const localTime = new Date(day.dt * 1000).toLocaleTimeString('en-EN', {
           timeZone: tzCity,
           hour: '2-digit',
           minute: '2-digit'
