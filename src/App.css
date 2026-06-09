@@ -71,6 +71,12 @@ body {
   background: rgba(0, 0, 0, 0.4);
 }
 
+@media only screen and (min-width: 768px) {
+    #current-weather-overlay {
+        border-radius: 0px 0px 2rem 2rem;
+    }
+}
+
 @media only screen and (min-width: 1200px) {
     #current-weather-overlay {
         height: 63%;
@@ -97,7 +103,7 @@ body {
 
 /* wind humidity overlay breakpoints */
 
-@media only screen and (min-width: 768px) {
+/* @media only screen and (min-width: 768px) {
     #wind-humidity-rain-overlay {
         width: 25% !important;
     }
@@ -106,12 +112,12 @@ body {
     #wind-humidity-rain-overlay {
         width: 15% !important;
     }
-}
+} */
 
 /* weather icons in cards */
 
 
-@media only screen and (min-width: 768px) {
+/* @media only screen and (min-width: 768px) {
     .weather-icon-card {
         width: 50% !important;
     }
@@ -126,7 +132,7 @@ body {
     .weather-icon-card {
         width: 20% !important;
     }
-}
+} */
 
 /* scrollbar forecast */
 
@@ -164,5 +170,11 @@ body {
 @media (min-width: 768px) {  /* Bootstrap's md breakpoint */
   .mobile-form-container {
     max-width: 500px;
+    border-color: white;
+    border-style: solid;
+    border-width: 0px 1px 0px 1px;
+  }
+  .maremma-dinamica {
+    border-radius: 2rem;
   }
 }

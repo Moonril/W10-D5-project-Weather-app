@@ -229,7 +229,7 @@ if (isLoading || !city || !cityForecast) {
                                 </div>
                             </div>
                             {/* wind - humidity - rain */}
-                            <div id="wind-humidity-rain-overlay" className="d-flex flex-row text-center justify-content-between border border-1 border-white rounded-5 p-3 bg-white bg-opacity-10 w-50 mt-1 align-self-center align-self-md-start blur-effect">
+                            <div id="wind-humidity-rain-overlay" className="d-flex flex-row text-center justify-content-between border border-1 border-white rounded-5 p-3 bg-white bg-opacity-10 w-50 mt-1 align-self-center  blur-effect">
                                 <div>
                                     <p className="fs-6 m-0"><i className="bi bi-wind"></i></p>
                                     <h2 className="fs-6 m-0"> {windPerHour(city.wind.speed).toFixed(0)} km/h
@@ -256,14 +256,14 @@ if (isLoading || !city || !cityForecast) {
 
                     {/* today's pressure + sunrise */}
 
-                    <Row className="m-0 p-3 justify-content-around justify-content-md-center border-1 border-bottom "  style={{ gap: '0.5rem' }}>
-                        <Col xs={5} md={3} lg={2} className="border border-1 border-white rounded-4 bg-white bg-opacity-10 text-start p-2">
+                    <Row className="m-0 p-3 justify-content-around border-1 border-bottom "  style={{ gap: '0.5rem' }}>
+                        <Col xs={5} md={3} lg={2} className="border border-1 border-white rounded-4 bg-white bg-opacity-10 text-start p-2 w-75">
                             <p className="m-0  fs-6 m-0">Sunrise</p>
                             <p className="m-0 fs-3 text-center"><i className="bi bi-sunrise"></i> {formatSunTime(city.sys.sunrise)}</p>
                             <p className="m-0  fs-6 m-0">Sunset</p>
                             <p className="m-0 fs-3 text-center"><i className="bi bi-sunset-fill"></i> {formatSunTime(city.sys.sunset)}</p>
                         </Col>
-                        <Col xs={5} md={3} lg={2} className="border border-1 border-white rounded-4 bg-white bg-opacity-10 text-center p-2">
+                        <Col xs={5} md={3} lg={2} className="border border-1 border-white rounded-4 bg-white bg-opacity-10 text-center p-2 w-75">
                             <p className="mb-1 text-start text-center">Pressure</p>
                             <p className="m-0 text-start">Ground level</p>
                             <p className="m-0 fs-3"><i className="bi bi-cloud-fog"></i> {city.main.pressure} hPa</p>
