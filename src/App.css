@@ -71,11 +71,11 @@ body {
   background: rgba(0, 0, 0, 0.4);
 }
 
-@media only screen and (min-width: 768px) {
+/* @media only screen and (min-width: 768px) {
     #current-weather-overlay {
         border-radius: 0px 0px 2rem 2rem;
     }
-}
+} */
 
 @media only screen and (min-width: 1200px) {
     #current-weather-overlay {
@@ -172,9 +172,9 @@ body {
     max-width: 500px;
     border-color: white;
     border-style: solid;
-    border-width: 0px 1px 0px 1px;
+    border-width: 1px 1px 0px 1px;
   }
-  .maremma-dinamica {
+  /* .maremma-dinamica {
     border-radius: 2rem;
-  }
+  } */
 }
